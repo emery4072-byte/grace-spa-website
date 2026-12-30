@@ -1,0 +1,166 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Grace Salon and Spa website sample</title><meta name="description" content="A website sample made for Grace Salon and Spa to review."><meta property="og:title" content="Grace Salon and Spa website sample"><meta property="og:description" content="Pick a service, a day and a time, and send your request on WhatsApp."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Marcellus&display=swap"><style>
+body{margin:0}
+a{color:#6b0e20}a:hover{color:#8f1a31}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e2b85c;outline-offset:3px}
+</style><template id="t">
+<div style="font-family: Jost, 'Century Gothic', sans-serif; font-size: 18px; line-height: 1.55; color: #2a2022; background: #f2f1f0">
+
+<p style="margin: 0; background: #fbf3e4; color: #3a0711; text-align: center; font-size: 15px; padding: 9px 20px">Website sample made for Grace Salon and Spa to review. This is not their official website.</p>
+<header style="background: #6b0e20; padding: 18px clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px">
+<img src="img/logo.png" alt="Grace Salon and Spa" style="width: 190px; height: auto; display: block">
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px">
+<a href="#services" style="color: #fbf3e4; text-decoration: none; padding: 10px 0">Services</a>
+<a href="#book" style="color: #fbf3e4; text-decoration: none; padding: 10px 0">Book</a>
+<a href="#visit" style="color: #fbf3e4; text-decoration: none; padding: 10px 0">Visit us</a>
+</nav>
+</header>
+
+<section>
+<img src="img/salon.jpg" alt="Inside Grace salon: styling chairs, lit mirrors and the gold Grace sign on a marble wall" style="display: block; width: 100%; height: clamp(260px, 50vw, 640px); object-fit: cover; object-position: 30% 40%">
+<div style="background: #6b0e20; color: #fbf3e4; padding: clamp(36px, 5vw, 64px) clamp(20px, 5vw, 64px)">
+<div style="max-width: 1152px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px 64px">
+<h1 style="margin: 0; flex: 1 1 460px; min-width: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: clamp(38px, 5.2vw, 68px); line-height: 1.08; color: #e2b85c; text-wrap: balance">Hair, spa and a little quiet in Vreed en Hoop</h1>
+<div style="flex: 1 1 320px; max-width: 420px; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 20px">Come in for a new style, a massage or a pedicure. We are open every day, 10&nbsp;am to 7&nbsp;pm.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#book" style="background: #e2b85c; color: #3a0711; text-decoration: none; font-weight: 600; padding: 14px 26px; border-radius: 4px">Request a time</a>
+<a href="tel:+5927312127" style="color: #fbf3e4; text-decoration: none; font-weight: 500; padding: 13px 24px; border: 1px solid #e2b85c; border-radius: 4px">Call 731 2127</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services" style="padding: clamp(52px, 7vw, 96px) clamp(20px, 5vw, 64px)">
+<div style="max-width: 1152px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.15; color: #6b0e20">What would you like today?</h2>
+<p style="margin: 0">Tap one or more. They go straight into your booking request.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 24px">
+<sc-for list="{{ services }}" as="s" hint-placeholder-count="4">
+<button type="button" onClick="{{ s.toggle }}" aria-pressed="{{ s.on }}" style="font: inherit; text-align: left; color: inherit; background: #ffffff; border: 0; border-radius: 6px; padding: 0; overflow: hidden; cursor: pointer; display: flex; flex-direction: column; box-shadow: {{ s.ring }}">
+<img src="{{ s.img }}" alt="{{ s.alt }}" style="display: block; width: 100%; height: clamp(210px, 24vw, 300px); object-fit: cover; object-position: {{ s.pos }}">
+<span style="display: flex; flex-direction: column; gap: 4px; padding: 20px 20px 22px; flex: 1">
+<span style="font-family: Marcellus, Georgia, serif; font-size: 25px; line-height: 1.2; color: #6b0e20">{{ s.name }}</span>
+<span style="font-size: 17px; line-height: 1.45">{{ s.text }}</span>
+<span style="font-size: 16px; color: #6a5c5f">[your price]</span>
+<span style="margin-top: auto; padding-top: 14px; font-weight: 600; color: #6b0e20">{{ s.label }}</span>
+</span>
+</button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="book" style="background: #6b0e20; color: #fbf3e4; padding: clamp(52px, 7vw, 96px) clamp(20px, 5vw, 64px)">
+<div style="max-width: 1152px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 72px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.15; color: #e2b85c">Request a time</h2>
+<p style="margin: 0">You chose: <strong style="font-weight: 600">{{ chosen }}</strong></p>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="nm">Your name</label>
+<input id="nm" type="text" autocomplete="name" value="{{ name }}" onChange="{{ setName }}" style="font: inherit; color: #2a2022; background: #ffffff; border: 0; border-radius: 4px; padding: 13px 14px; width: 100%; box-sizing: border-box">
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<label for="dy">Day</label>
+<select id="dy" value="{{ day }}" onChange="{{ setDay }}" style="font: inherit; color: #2a2022; background: #ffffff; border: 0; border-radius: 4px; padding: 13px 14px; width: 100%; height: 54px; box-sizing: border-box">
+<sc-for list="{{ days }}" as="d" hint-placeholder-count="7"><option value="{{ d }}">{{ d }}</option></sc-for>
+</select>
+</div>
+<div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<label for="tm">Time</label>
+<select id="tm" value="{{ time }}" onChange="{{ setTime }}" style="font: inherit; color: #2a2022; background: #ffffff; border: 0; border-radius: 4px; padding: 13px 14px; width: 100%; height: 54px; box-sizing: border-box">
+<sc-for list="{{ times }}" as="t" hint-placeholder-count="9"><option value="{{ t }}">{{ t }}</option></sc-for>
+</select>
+</div>
+</div>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 20px">
+<p style="margin: 0; color: #f3d9a0">Your message to the salon</p>
+<p aria-live="polite" style="margin: 0; background: #fbf3e4; color: #2a2022; border-radius: 14px 14px 14px 2px; padding: 22px 24px; font-size: 20px; line-height: 1.5; overflow-wrap: anywhere">{{ message }}</p>
+<a href="{{ waLink }}" target="_blank" rel="noopener" style="background: #e2b85c; color: #3a0711; text-decoration: none; text-align: center; font-weight: 600; font-size: 19px; padding: 16px 26px; border-radius: 4px">Send on WhatsApp</a>
+<p style="margin: 0; font-size: 16px">We will reply to confirm your time.</p>
+</div>
+</div>
+</section>
+
+<section style="padding: clamp(52px, 7vw, 96px) clamp(20px, 5vw, 64px)">
+<div style="max-width: 1152px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 72px">
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-family: Marcellus, Georgia, serif; font-size: 92px; line-height: 1; color: #6b0e20">4.7</p>
+<p style="margin: 0">out of 5, from 12 Google reviews</p>
+</div>
+<div style="flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px; font-family: Marcellus, Georgia, serif; font-size: clamp(24px, 2.5vw, 31px); line-height: 1.3; color: #6b0e20">
+<p style="margin: 0">“…everyone was so welcoming and friendly”</p>
+<p style="margin: 0">“Good ambience and excellent work.”</p>
+<p style="margin: 0">“Service was exceptional!!! My new favorite spot”</p>
+</div>
+</div>
+</section>
+
+<section id="visit" style="background: #ffffff">
+<div style="display: flex; flex-wrap: wrap">
+<img src="img/chairs.jpg" alt="Row of black styling chairs and trolleys along the mirrors" style="flex: 1 1 420px; min-width: 0; width: 100%; height: 480px; object-fit: cover; object-position: 50% 78%; display: block">
+<div style="flex: 1 1 420px; min-width: 0; box-sizing: border-box; padding: clamp(40px, 5vw, 72px) clamp(20px, 5vw, 64px); display: flex; flex-direction: column; justify-content: center; gap: 20px">
+<h2 style="margin: 0; font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.15; color: #6b0e20">Come and see us</h2>
+<p style="margin: 0; font-size: 20px">Track A Junction, West Bank<br>Vreed en Hoop</p>
+<p style="margin: 0; font-size: 20px">Open every day, 10 am to 7 pm</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Grace+spa+and+hair+salon+Vreed+en+hoop&amp;query_place_id=ChIJnR0Y0nrvr40RIX35rHtThxE" target="_blank" rel="noopener" style="background: #6b0e20; color: #fbf3e4; text-decoration: none; font-weight: 600; padding: 14px 26px; border-radius: 4px">Get directions</a>
+<a href="tel:+5927312127" style="color: #6b0e20; text-decoration: none; font-weight: 600; padding: 13px 24px; border: 1px solid #6b0e20; border-radius: 4px">Call 731 2127</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="background: #3a0711; color: #fbf3e4; padding: 26px clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: 16px">
+<span>Grace Salon and Spa, Vreed en Hoop</span>
+<span>Website sample by Shopfront GY, 751 4409</span>
+</footer>
+
+</div>
+</template><div id="r"></div><script>class DCLogic{constructor(){this.props={}}setState(o){Object.assign(this.state,o);draw()}}
+class Component extends DCLogic {
+state = { picked: ['massage'], name: '', day: 'Saturday', time: '10 am' };
+renderVals() {
+const st = this.state;
+const all = [
+{ id: 'hair', name: 'Hair', text: 'Cuts, washing and styling', img: 'img/salon.jpg', alt: 'Styling chairs and lit mirrors', pos: '88% 50%' },
+{ id: 'massage', name: 'Massage', text: 'Unwind in your own private room', img: 'img/massage.jpg', alt: 'Massage table beside a gold and grey marble wall', pos: '50% 72%' },
+{ id: 'pedicure', name: 'Pedicure', text: 'Soft chairs and a warm foot soak', img: 'img/pedicure.jpg', alt: 'Two recliners with white foot baths', pos: '50% 78%' },
+{ id: 'facial', name: 'Facial', text: 'Skin care in a quiet room', img: 'img/facial.jpg', alt: 'Facial bed with a pink cover and skin care equipment', pos: '50% 70%' }
+];
+const services = all.map((s) => {
+const on = st.picked.includes(s.id);
+return { ...s, on, label: on ? 'Added ✓' : 'Add to my request', ring: on ? '0 0 0 4px #d3a544' : '0 0 0 1px #ddd8d6',
+toggle: () => this.setState({ picked: on ? st.picked.filter((x) => x !== s.id) : [...st.picked, s.id] }) };
+});
+const names = all.filter((s) => st.picked.includes(s.id)).map((s) => s.name.toLowerCase());
+const list = names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0];
+const who = st.name.trim();
+const message = 'Hi Grace!' + (who ? ' My name is ' + who + '.' : '') + ' I would like to book ' + (list || 'a visit') + ' on ' + st.day + ' at ' + st.time + '. Is that time free?';
+return {
+services, message,
+chosen: list || 'nothing yet, tap a service above',
+name: st.name, day: st.day, time: st.time,
+days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+times: ['10 am', '11 am', '12 noon', '1 pm', '2 pm', '3 pm', '4 pm', '5 pm', '6 pm'],
+setName: (e) => this.setState({ name: e.target.value }),
+setDay: (e) => this.setState({ day: e.target.value }),
+setTime: (e) => this.setState({ time: e.target.value }),
+waLink: 'https://wa.me/5927312127?text=' + encodeURIComponent(message)
+};
+}
+}
+
+const T=document.getElementById('t').content,root=document.getElementById('r'),c=new Component();
+const get=(v,p)=>p.trim().split('.').reduce((a,k)=>a==null?a:a[k],v);
+function walk(n,v){if(n.nodeType==3)return document.createTextNode(n.data.replace(/{{(.*?)}}/g,(m,p)=>get(v,p)));
+if(n.nodeType!=1)return document.createTextNode('');
+if(n.localName=='sc-for'){const f=document.createDocumentFragment();get(v,n.getAttribute('list').slice(2,-2)).forEach(x=>n.childNodes.forEach(k=>f.append(walk(k,{...v,[n.getAttribute('as')]:x}))));return f}
+const e=document.createElement(n.localName);let val;for(const a of n.attributes){const m=a.value.match(/^{{(.*)}}$/);if(a.name.startsWith('on'))e.addEventListener(a.name=='onchange'?(n.localName=='input'?'input':'change'):a.name.slice(2),get(v,m[1]));else{const x=a.value.replace(/{{(.*?)}}/g,(q,p)=>get(v,p));if(a.name=='value')val=x;else e.setAttribute(a.name,x)}}
+n.childNodes.forEach(k=>e.append(walk(k,v)));if(val!=null)n.localName=='option'?e.setAttribute('value',val):(e.value=val);return e}
+function draw(){const id=document.activeElement.id;root.replaceChildren(...[...T.childNodes].map(k=>walk(k,c.renderVals())));if(id&&document.getElementById(id))document.getElementById(id).focus()}
+draw();</script></html>
